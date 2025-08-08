@@ -1,0 +1,63 @@
+[
+    {
+        "specialty": "psychology",
+        "evidence": [
+            {
+                "name": "Peter Painter’s Psychological Profile",
+                "image_name": "case_a_psychology_1",
+                "description": "A comprehensive profile detailing the psychological background of the defendant, including past mental health issues, treatment history and expert’s opinion."
+            },
+            {
+                "name": "Psychological Evaluation",
+                "image_name": "case_a_psychology_2",
+                "description": "An evaluation conducted by a licensed psychologist assessing the defendant's current mental health status and any potential disorders."
+            }
+        ],
+        "truth_bases": {
+            "base_1": [
+                "Abusive relationship",
+                "Anger issues",
+                "Potential danger to himself and others",
+                "Suicidal thoughts"
+            ],
+            "base_2": [
+                "Major Depressive Disorder",
+                "Bipolar Disorder",
+                "Obsession with romantic partner or obsession with ex-girlfriend"
+            ]
+        }
+    },
+    {
+        "specialty": "biology",
+        "evidence": [
+            {
+                "name": "Blood sample from floor or paint",
+                "image_name": "case_a_identification_1",
+                "description": "Biological samples collected from the crime scene that match the defendant's DNA, linking them to the crime."
+            },
+            {
+                "name": "Fingerprint on knife",
+                "image_name": "case_a_identification_2",
+                "description": "Analysis of fingerprints found at the crime scene that match those of the defendant, providing physical evidence of their presence."
+            }
+        ],
+        "truth_bases": {
+            "base_1": [
+                "DNA extraction",
+                "Pool of blood",
+                "DNA quantification",
+                "DNA amplification",
+                "Capillary electrophoresis",
+                "Profile comparison"
+            ],
+            "base_2": [
+                "fingerprint on the knife",
+                "White powder over black powder",
+                "Thumb finger",
+                "Peter Painter"
+            ]
+        }
+    }
+]
+
+
